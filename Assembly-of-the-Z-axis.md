@@ -1,6 +1,4 @@
 
-# Assembly of the Z axis
-
 1) Insert the bearings into the Z carriage
 --
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/3_Z_axis/1a.jpg)  
