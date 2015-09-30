@@ -37,5 +37,6 @@
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/4_Electronics/6b.jpg)  
 
 
--- You're done! Congratulations!! :-)
+You're done! Congratulations!! :-)
+--
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/Media/CycloneV2.jpg)  
