@@ -1,6 +1,4 @@
 
-# Assembly of the electronics
-
 1) Prepare the cable for the power supply
 --
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/4_Electronics/1a.jpg)  
