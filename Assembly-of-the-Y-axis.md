@@ -126,4 +126,14 @@
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/21a.jpg)  
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/21b.jpg)  
 
+Credits
+--
+[Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**.  
+![CC-BY-SA](https://github.com/Obijuan/open-fpga-verilog-tutorial/blob/master/tutorial/T00-Intro/images/bq-logo-cc-sa-small-150px.png)  
+License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/3.0/>)**  
+
+Disclaimer  
+--
+This hardware/software is provided "as is", and you use the hardware/software at your own risk. Under no circumstances shall any author be liable for direct, indirect, special, incidental, or consequential damages resulting from the use, misuse, or inability to use this hardware/software, even if the authors have been advised of the possibility of such damages.  
+
 
