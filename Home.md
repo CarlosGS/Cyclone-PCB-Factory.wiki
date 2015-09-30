@@ -2,6 +2,8 @@
 
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/Media/CycloneV2.jpg)  
 
+All the necessary files can be found in the [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) section of the GitHub repository.  
+
 1. [**Assembly of the X axis**](Assembly-of-the-X-axis)  
 1. [**Assembly of the Y axis**](Assembly-of-the-Y-axis)  
 1. [**Assembly of the Z axis**](Assembly-of-the-Z-axis)  
@@ -16,7 +18,7 @@ If you are interested in this project, please consider joining our mail list:
 Credits
 --
 [Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**.  
-![CC-BY-SA(https://github.com/Obijuan/open-fpga-verilog-tutorial/blob/master/tutorial/T00-Intro/images/bq-logo-cc-sa-small-150px.png)  
+![CC-BY-SA](https://github.com/Obijuan/open-fpga-verilog-tutorial/blob/master/tutorial/T00-Intro/images/bq-logo-cc-sa-small-150px.png)  
 License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/3.0/>)**  
 
 Translation contributors
