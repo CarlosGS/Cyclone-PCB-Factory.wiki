@@ -3,129 +3,129 @@
 
 1) Prepare the main frames
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/1a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/1b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/1a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/1b.jpg)  
 
 
 2) Mount the X endstop
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/2a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/2b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/2a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/2b.jpg)  
 
 
 3) Add rubber feet to the base of the machine
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/3a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/3b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/3a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/3b.jpg)  
 
 
 4) Fix the main frames to the base
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/4a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/4b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/4a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/4b.jpg)  
 
 
 5) Mount the Y endstop
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/5a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/5b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/5a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/5b.jpg)  
 
 
 6) Fix the Y back frame to the base
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/6a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/6b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/6a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/6b.jpg)  
 
 
 7) Fix the Y front frame to the base
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/7a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/7b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/7a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/7b.jpg)  
 
 
 8) Fix the two Y rod idlers to the base
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/8a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/8b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/8a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/8b.jpg)  
 
 
 9) Prepare the Y linear bearing holders
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/9a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/9b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/9a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/9b.jpg)  
 
 
 10) Mount the Y smooth rods
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/10a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/10b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/10a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/10b.jpg)  
 
 
 11) Tighten the screws for the Y smooth rods
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/11a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/11b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/11a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/11b.jpg)  
 
 
 12) Incorporate the electronics (in this case Mega3D)
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/12a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/12b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/12a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/12b.jpg)  
 
 
 13) Prepare the Y threaded rod
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/13a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/13b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/13a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/13b.jpg)  
 
 
 14) Mount the Y threaded rod
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/14a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/14b.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/14c.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/14d.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/14a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/14b.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/14c.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/14d.jpg)  
 
 
 15) Prepare the workbed (work base)
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/15a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/15b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/15a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/15b.jpg)  
 
 
 16) Mount the workbed and adjust the anti-backlash mechanism
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/16a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/16b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/16a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/16b.jpg)  
 
 
 17) Mount the work vise
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/17a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/17b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/17a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/17b.jpg)  
 
 
 18) Prepare the motor for the Y axis
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/18a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/18b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/18a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/18b.jpg)  
 
 
 19) Mount the motor for the Y axis
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/19a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/19b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/19a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/19b.jpg)  
 
 
 20) Mount the Y gear cover
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/20a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/20b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/20a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/20b.jpg)  
 
 
 21) Finish assembling the work vise
 --
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/21a.png)  
-![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/21b.png)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/21a.jpg)  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/21b.jpg)  
 
 
