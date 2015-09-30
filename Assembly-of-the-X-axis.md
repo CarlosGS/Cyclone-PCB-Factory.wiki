@@ -1,6 +1,4 @@
 
-# Assembly of the X axis
-
 1) Mount the smooth rods in the X carriage
 --
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/2_X_axis/1a.jpg)  
