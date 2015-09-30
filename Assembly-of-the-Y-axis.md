@@ -1,6 +1,4 @@
 
-# Assembly of the Y axis
-
 1) Prepare the main frames
 --
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/1a.jpg)  
