@@ -53,13 +53,22 @@ Misceláneo
 |---|---|
 | Interruptor final de carrera | 2 |
 | Electrónica Mega3D | 1 |
-| Muelle 11x15mm - 5 espiras  | 4 |
+| Muelle \* | 4 |
 | Base principal (madera o metacrilato). 280x250mm | 1 |
 | Base de trabajo  (madera o metacrilato). 215x120mm | 1 |
 | Tubo de silicona. 12x16x50mm | 1 metro |
 | Motor NEMA 17 | 3 |
 | Tubo recogecables | 1 metro |
 | Cable sonda (con pinzas de cocodrilo) | 1 |
+
+\* Los muelles deben ser similares a los siguientes. Lo más importante es que deslicen libremente por una varilla roscada de 8mm.
+```
+Longitud: 15mm
+Diametro externo: 11mm
+Hilo: 1mm
+Espiras: 5
+Extremo: cerrado, sin limar
+```
 
 Por favor, ayuda a otros constructores modificando la wiki si encuentras algún error. Gracias! :-)
 --
