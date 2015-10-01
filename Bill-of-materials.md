@@ -54,13 +54,15 @@ Miscellaneous
 | Endstop switch | 2 |
 | Mega3D electronics | 1 |
 | Spring. 11x15mm - 5 turns | 4 |
-| Main base (wood or plexiglass) | 1 |
-| Work base (wood or plexiglass) | 1 |
+| Main base (wood or plexiglass). 280x250mm | 1 |
+| Work base (wood or plexiglass). 215x120mm | 1 |
 | Silicone tube 12x16x50mm | 1 meter |
 | NEMA 17 motor | 3 |
 | Cable guide tube | 1 meter |
 | Probe cable (w/ crocodile clips) | 1 |
 
+Please help other builders by fixing the wiki if you spot any mistake. Thanks! :-)
+--
 
 Credits
 --
