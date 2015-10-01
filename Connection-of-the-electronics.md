@@ -36,7 +36,7 @@ Once you have [assembled the full machine](https://github.com/carlosgs/Cyclone-P
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/4_Electronics/6b.jpg)  
 
 
-You're done! Congratulations!! :-)
+You are done! Congratulations!! :-)
 --
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/Media/CycloneV2.jpg)  
 
