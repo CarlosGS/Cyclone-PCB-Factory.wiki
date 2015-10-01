@@ -10,7 +10,7 @@ Then follow the instruction manual in this order:
 1. [**Assembly of the Y axis**](Assembly-of-the-Y-axis)  
 1. [**Assembly of the X axis**](Assembly-of-the-X-axis)  
 1. [**Assembly of the Z axis**](Assembly-of-the-Z-axis)  
-1. [**Assembly of the electronics**](Assembly-of-the-electronics)  
+1. [**Assembly of the electronics**](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Connection-of-the-electronics)  
 
 Need support? Join the Mail list / Forum
 --
