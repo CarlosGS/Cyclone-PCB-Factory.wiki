@@ -72,7 +72,7 @@ Excellent! Now you can proceed to the [assembly of the Z axis](https://github.co
 
 Credits
 --
-[Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**. ([list of translation contributors)](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki#translation-contributors)  
+[Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**. ([list of translation contributors](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki#translation-contributors))  
 ![CC-BY-SA](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/bq-logo-cc-sa-small-150px.png)  
 License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
 
