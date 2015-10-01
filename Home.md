@@ -2,11 +2,11 @@
 
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/Media/CycloneV2.jpg)  
 
-All the necessary files can be found in the [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) section of the GitHub repository.  
-
 
 Instructions
 --
+Download all the necessary files from the [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) section of the GitHub repository.  
+Then follow the instruction manual:  
 1. [**Assembly of the X axis**](Assembly-of-the-X-axis)  
 1. [**Assembly of the Y axis**](Assembly-of-the-Y-axis)  
 1. [**Assembly of the Z axis**](Assembly-of-the-Z-axis)  
