@@ -1,3 +1,4 @@
+This is the second part of the assembly process. You need to have built [the Y axis](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Assembly-of-the-Y-axis) first.  
 
 1) Mount the smooth rods in the X carriage
 --
