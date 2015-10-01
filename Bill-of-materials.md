@@ -1,6 +1,6 @@
 Tornillos
 --
-| Descripción | Piezas |
+| Descripción | Cantidad |
 |---|---|
 | M3x18 | 43 |
 | M3X10 | 16 |
@@ -11,26 +11,29 @@ Tornillos
 
 Arandelas
 --
-| Descripción | Piezas |
+| Descripción | Cantidad |
 |---|---|
 | M3 | 8 |
 | M8 | 6 |
 
 Tuercas
 --
-| Descripción | Piezas |
+| Descripción | Cantidad |
 |---|---|
 | M3 | 67 |
 | M8 | 11 |
 | M8 AUTOBLOCANTE | 2 |
-| BASE | 1 |
-| FINAL DECARRERA  | 2 |
+
+Rodamientos
+--
+| Descripción | Cantidad |
+|---|---|
 | RODAMIENTOS LM8UU | 11 |
 | RODAMIENTOS B608ZZ | 5 |
 
 Varillas lisas
 --
-| Descripción | Piezas |
+| Descripción | Cantidad |
 |---|---|
 | 8X210 | 1 |
 | 8X150 | 2 |
@@ -38,7 +41,7 @@ Varillas lisas
 
 Varillas roscadas
 --
-| Descripción | Piezas |
+| Descripción | Cantidad |
 |---|---|
 | 8X205 | 1 |
 | 8X290 | 1 |
@@ -46,15 +49,17 @@ Varillas roscadas
 
 Misceláneo
 --
-| Descripción | Piezas |
+| Descripción | Cantidad |
 |---|---|
+| FINAL DECARRERA  | 2 |
 | PLACA MEGA+SUPLEMENTO | 1 |
 | MUELLE 11X15-5ESPIRAS  | 4 |
 | BASE 8mm METRACRILATO | 1 |
 | BASE 3mm METRACRILATO | 1 |
-| TUBO TRANSPARENTE 12X16X50 | 1M |
+| TUBO TRANSPARENTE 12X16X50 | 1 metro |
 | MOTOR NEMA 17 | 3 |
-| TUBO RECOJECABLES | 1M |
+| TUBO RECOJECABLES | 1 metro |
+| CABLES SONDA | 1 |
 
 
 Credits
