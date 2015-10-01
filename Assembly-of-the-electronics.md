@@ -1,3 +1,4 @@
+Once you have [assembled the full machine](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Assembly-of-the-Y-axis) you can proceed to make the electrical connections.  
 
 1) Prepare the cable for the power supply
 --
