@@ -5,7 +5,7 @@
 
 Instructions
 --
-Check out the [**bill of materials**](Bill-of-materials) and 3D print all the necessary files ( get them from the [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) section of the GitHub repository).  
+Check out the [**bill of materials**](Bill-of-materials) and **3D print all the necessary parts** ( get them from the [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) section of the GitHub repository).  
 Then follow the instruction manual in this order:  
 
 1. [**Assembly of the Y axis**](Assembly-of-the-Y-axis)  
@@ -15,7 +15,7 @@ Then follow the instruction manual in this order:
 
 Instrucciones en Español / Instructions in Spanish
 --
-Recopila los materiales de la [**lista de la compra**](ES.-Lista-de-la-compra) e imprímete todas las piezas (puedes encontrarlas en la carpeta [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) del repositorio GitHub).  
+Recopila los materiales de la [**lista de la compra**](ES.-Lista-de-la-compra) e **imprímete todas las piezas** (puedes encontrarlas en la carpeta [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) del repositorio GitHub).  
 Cuando tengas todo listo, sigue las instrucciones de montaje paso a paso:  
 
 1. [**Montaje del eje Y**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_1_Montaje_del_Eje_Y.pdf) (PDF)
