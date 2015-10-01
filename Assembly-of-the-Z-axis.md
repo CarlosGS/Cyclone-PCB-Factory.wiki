@@ -1,3 +1,4 @@
+This is the third part of the assembly process. You need to have built [the X axis](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Assembly-of-the-X-axis) first.  
 
 1) Insert the bearings into the Z carriage
 --
