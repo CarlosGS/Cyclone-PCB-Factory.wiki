@@ -53,6 +53,7 @@ Miscellaneous
 |---|---|
 | Endstop switch | 2 |
 | Mega3D electronics | 1 |
+| 12V power supply (min. 2 Amp) | 1 |
 | Spring \* | 4 |
 | Main base (wood or plexiglass). 280x250mm | 1 |
 | Work base (wood or plexiglass). 215x120mm | 1 |
