@@ -7,7 +7,7 @@ Tornillos
 | M3x20mm | 4 |
 | M3x8mm | 6 |
 | M3x25mm | 5 |
-| Esparrago M3x4mm | 3 |
+| Espárrago M3x4mm | 3 |
 
 Arandelas
 --
