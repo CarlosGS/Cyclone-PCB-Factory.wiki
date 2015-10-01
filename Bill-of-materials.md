@@ -1,5 +1,5 @@
-| Descripción | Piezas | |
-| |---|---| |
+| Descripción | Piezas |
+|---|---|
 | **TORNILLOS** | |
 | M3x18 | 43 |
 | M3X10 | 16 |
