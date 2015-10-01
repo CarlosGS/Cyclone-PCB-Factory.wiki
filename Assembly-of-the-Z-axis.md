@@ -71,6 +71,8 @@ This is the third part of the assembly process. You need to have built [the X ax
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/3_Z_axis/12a.jpg)  
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/3_Z_axis/12b.jpg)  
 
+Sweet! You are almost done, the last part is the [assembly of the electronics](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Assembly-of-the-electronics)  
+
 Credits
 --
 [Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**.  
