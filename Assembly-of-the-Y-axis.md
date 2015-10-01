@@ -1,3 +1,4 @@
+This is the first part of the assembly process.  
 
 1) Prepare the main frames
 --
