@@ -1,12 +1,16 @@
+Tornillos
+--
 | Descripción | Piezas |
 |---|---|
-| **TORNILLOS** | |
 | M3x18 | 43 |
 | M3X10 | 16 |
 | M3X20 | 4 |
 | M3X8 | 6 |
 | M3X25 | 5 |
 | ESPARRAGO M3X4 | 3 |
+
+| Descripción | Piezas |
+|---|---|
 | **ARANDELAS** | |
 | M3 | 8 |
 | M8 | 6 |
@@ -34,3 +38,9 @@
 | TUBO TRANSPARENTE 12X16X50 | 1M |
 | MOTOR NEMA 17 | 3 |
 | TUBO RECOJECABLES | 1M |
+
+
+Credits
+--
+Bill of materials created by **Roberto Barrilero**  
+License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
