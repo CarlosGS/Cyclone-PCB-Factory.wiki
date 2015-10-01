@@ -66,6 +66,8 @@ This is the second part of the assembly process. You need to have built [the Y a
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/2_X_axis/11a.jpg)  
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/2_X_axis/11b.jpg)  
 
+Excellent! Now you can proceed to the [assembly of the Z axis](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Assembly-of-the-Z-axis)  
+
 Credits
 --
 [Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**.  
