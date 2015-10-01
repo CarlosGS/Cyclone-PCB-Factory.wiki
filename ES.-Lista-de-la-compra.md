@@ -2,12 +2,12 @@ Tornillos
 --
 | Descripción | Cantidad |
 |---|---|
-| M3x18 | 43 |
-| M3X10 | 16 |
-| M3X20 | 4 |
-| M3X8 | 6 |
-| M3X25 | 5 |
-| ESPARRAGO M3X4 | 3 |
+| M3x18mm | 43 |
+| M3X10mm | 16 |
+| M3X20mm | 4 |
+| M3X8mm | 6 |
+| M3X25mm | 5 |
+| ESPARRAGO M3x4mm | 3 |
 
 Arandelas
 --
@@ -35,28 +35,28 @@ Varillas lisas
 --
 | Descripción | Cantidad |
 |---|---|
-| 8X210 | 1 |
-| 8X150 | 2 |
-| 8X250 | 2 |
+| 8x210mm | 1 |
+| 8x150mm | 2 |
+| 8x250mm | 2 |
 
 Varillas roscadas
 --
 | Descripción | Cantidad |
 |---|---|
-| 8X205 | 1 |
-| 8X290 | 1 |
-| 8X95 | 1 |
+| M8x205mm | 1 |
+| M8x290mm | 1 |
+| M8x95mm | 1 |
 
 Misceláneo
 --
 | Descripción | Cantidad |
 |---|---|
-| FINAL DECARRERA  | 2 |
-| PLACA MEGA+SUPLEMENTO | 1 |
-| MUELLE 11X15-5ESPIRAS  | 4 |
+| FINAL DE CARRERA  | 2 |
+| PLACA MEGA3D+SUPLEMENTO | 1 |
+| MUELLE 11x15mm - 5 ESPIRAS  | 4 |
 | BASE 8mm METACRILATO | 1 |
 | BASE 3mm METACRILATO | 1 |
-| TUBO TRANSPARENTE 12X16X50 | 1 metro |
+| TUBO TRANSPARENTE 12x16x50mm | 1 metro |
 | MOTOR NEMA 17 | 3 |
 | TUBO RECOJECABLES | 1 metro |
 | CABLES SONDA | 1 |
