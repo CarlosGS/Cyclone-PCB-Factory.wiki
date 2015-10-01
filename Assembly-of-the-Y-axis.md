@@ -127,6 +127,8 @@ This is the first part of the assembly process.
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/21a.jpg)  
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/21b.jpg)  
 
+Well done! Now you can proceed to the [assembly of the X axis](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Assembly-of-the-X-axis)  
+
 Credits
 --
 [Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**.  
