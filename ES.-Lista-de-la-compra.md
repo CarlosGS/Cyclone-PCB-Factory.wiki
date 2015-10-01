@@ -54,13 +54,15 @@ Misceláneo
 | Interruptor final de carrera | 2 |
 | Electrónica Mega3D | 1 |
 | MUELLE 11x15mm - 5 ESPIRAS  | 4 |
-| Base principal (madera o metacrilato) | 1 |
-| Base de trabajo  (madera o metacrilato) | 1 |
+| Base principal (madera o metacrilato). 280x250mm | 1 |
+| Base de trabajo  (madera o metacrilato). 215x120mm | 1 |
 | Tubo de silicona. 12x16x50mm | 1 metro |
 | Motor NEMA 17 | 3 |
 | Tubo recogecables | 1 metro |
 | Cable sonda (con pinzas de cocodrilo) | 1 |
 
+Por favor, ayuda a otros constructores modificando la wiki si encuentras algún error. Gracias! :-)
+--
 
 Créditos
 --
