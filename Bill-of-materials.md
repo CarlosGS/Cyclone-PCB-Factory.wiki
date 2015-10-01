@@ -53,7 +53,7 @@ Miscellaneous
 |---|---|
 | Endstop switch | 2 |
 | Mega3D electronics | 1 |
-| Spring **\*** | 4 |
+| Spring \* | 4 |
 | Main base (wood or plexiglass). 280x250mm | 1 |
 | Work base (wood or plexiglass). 215x120mm | 1 |
 | Silicone tube 12x16x50mm | 1 meter |
@@ -61,7 +61,7 @@ Miscellaneous
 | Cable guide tube | 1 meter |
 | Probe cable (w/ crocodile clips) | 1 |
 
-**\*** The springs should have approximately the following characteristics. The most important fact is that they should slide easily in a 8mm threaded rod.
+\* The springs should have approximately the following characteristics. The most important fact is that they should slide easily in a 8mm threaded rod.
 ```
 Length: 15mm
 External diameter: 11mm
