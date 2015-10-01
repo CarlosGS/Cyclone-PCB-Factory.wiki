@@ -53,6 +53,7 @@ Misceláneo
 |---|---|
 | Interruptor final de carrera | 2 |
 | Electrónica Mega3D | 1 |
+| Fuente de alimentación 12V (min. 2 Amp) | 1 |
 | Muelle \* | 4 |
 | Base principal (madera o metacrilato). 280x250mm | 1 |
 | Base de trabajo  (madera o metacrilato). 215x120mm | 1 |
