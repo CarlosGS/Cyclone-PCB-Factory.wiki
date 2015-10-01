@@ -3,10 +3,10 @@ Tornillos
 | Descripción | Cantidad |
 |---|---|
 | M3x18mm | 43 |
-| M3X10mm | 16 |
-| M3X20mm | 4 |
-| M3X8mm | 6 |
-| M3X25mm | 5 |
+| M3x10mm | 16 |
+| M3x20mm | 4 |
+| M3x8mm | 6 |
+| M3x25mm | 5 |
 | ESPARRAGO M3x4mm | 3 |
 
 Arandelas
