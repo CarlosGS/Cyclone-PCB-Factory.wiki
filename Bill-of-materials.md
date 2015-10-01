@@ -1,65 +1,65 @@
-Tornillos
+Screws
 --
-| Descripción | Cantidad |
+| Item | Amount |
 |---|---|
-| M3x18 | 43 |
-| M3X10 | 16 |
-| M3X20 | 4 |
-| M3X8 | 6 |
-| M3X25 | 5 |
-| ESPARRAGO M3X4 | 3 |
+| M3x18mm | 43 |
+| M3x10mm | 16 |
+| M3x20mm | 4 |
+| M3x8mm | 6 |
+| M3x25mm | 5 |
+| set/grub screw M3x4mm | 3 |
 
-Arandelas
+Washers
 --
-| Descripción | Cantidad |
+| Item | Amount |
 |---|---|
 | M3 | 8 |
 | M8 | 6 |
 
-Tuercas
+Nuts
 --
-| Descripción | Cantidad |
+| Item | Amount |
 |---|---|
 | M3 | 67 |
 | M8 | 11 |
-| M8 AUTOBLOCANTE | 2 |
+| locking M8 | 2 |
 
-Rodamientos
+Bearings
 --
-| Descripción | Cantidad |
+| Item | Amount |
 |---|---|
-| RODAMIENTOS LM8UU | 11 |
-| RODAMIENTOS B608ZZ | 5 |
+| LM8UU | 11 |
+| B608ZZ | 5 |
 
-Varillas lisas
+Smooth rods
 --
-| Descripción | Cantidad |
+| Item | Amount |
 |---|---|
-| 8X210 | 1 |
-| 8X150 | 2 |
-| 8X250 | 2 |
+| 8x210mm | 1 |
+| 8x150mm | 2 |
+| 8x250mm | 2 |
 
-Varillas roscadas
+Threaded rods
 --
-| Descripción | Cantidad |
+| Item | Amount |
 |---|---|
-| 8X205 | 1 |
-| 8X290 | 1 |
-| 8X95 | 1 |
+| M8x205mm | 1 |
+| M8x290mm | 1 |
+| M8x95mm | 1 |
 
-Misceláneo
+Miscellaneous
 --
-| Descripción | Cantidad |
+| Item | Amount |
 |---|---|
-| FINAL DECARRERA  | 2 |
-| PLACA MEGA+SUPLEMENTO | 1 |
-| MUELLE 11X15-5ESPIRAS  | 4 |
-| BASE 8mm METACRILATO | 1 |
-| BASE 3mm METACRILATO | 1 |
-| TUBO TRANSPARENTE 12X16X50 | 1 metro |
-| MOTOR NEMA 17 | 3 |
-| TUBO RECOJECABLES | 1 metro |
-| CABLES SONDA | 1 |
+| Endstop switch | 2 |
+| Mega3D electronics | 1 |
+| Spring. 11x15mm - 5 turns | 4 |
+| Main base (wood or plexiglass) | 1 |
+| Work base (wood or plexiglass) | 1 |
+| Silicone tube 12x16x50mm | 1 meter |
+| NEMA 17 motor | 3 |
+| Cable guide tube | 1 meter |
+| Probe cable (w/ crocodile clips) | 1 |
 
 
 Credits
