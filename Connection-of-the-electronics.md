@@ -43,7 +43,7 @@ You are done! Congratulations!! :-)
 Credits
 --
 [Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**.  
-![CC-BY-SA](https://github.com/Obijuan/open-fpga-verilog-tutorial/blob/master/tutorial/T00-Intro/images/bq-logo-cc-sa-small-150px.png)  
+![CC-BY-SA](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/bq-logo-cc-sa-small-150px.png)  
 License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
 
 Disclaimer  
