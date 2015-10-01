@@ -71,7 +71,7 @@ This is the third part of the assembly process. You need to have built [the X ax
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/3_Z_axis/12a.jpg)  
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/3_Z_axis/12b.jpg)  
 
-Sweet! You are almost done, the only thing remaining is to [connect the electronics](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Connection-of-the-electronics)  
+Sweet! You are almost done, the only thing remaining is to [connect the electronics](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Connection-of-the-electronics).  
 
 Credits
 --
