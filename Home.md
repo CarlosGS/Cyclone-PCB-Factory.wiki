@@ -13,6 +13,13 @@ Then follow the instruction manual in this order:
 1. [**Assembly of the Z axis**](Assembly-of-the-Z-axis)  
 1. [**Connection of the electronics**](Connection-of-the-electronics)  
 
+Instrucciones en Español / Instructions in Spanish
+--
+1. [**Montaje del eje Y**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_1_Montaje_del_Eje_Y.pdf)  
+1. [**Montaje del eje X**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_2_Montaje_del_Eje_X.pdf)  
+1. [**Montaje del eje Z**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_3_Montaje_del_Eje_Z.pdf)  
+1. [**Conexión de la electrónica**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_4_Montaje_de_la_Electronica.pdf)  
+
 Need support? Join the Mail list / Forum
 --
 If you are interested in this project, please consider joining our mail list:  
