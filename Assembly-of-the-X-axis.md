@@ -39,7 +39,9 @@ This is the second part of the assembly process. You need to have built [the Y a
 
 7) Tighten the screws of the smooth rod holders
 --
+<!---
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/2_X_axis/7a.jpg)  
+--->
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/2_X_axis/7b.jpg)  
 
 
