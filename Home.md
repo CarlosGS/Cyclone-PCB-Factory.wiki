@@ -32,9 +32,10 @@ Credits
 ![CC-BY-SA](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/bq-logo-cc-sa-small-150px.png)  
 License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
 
-Translation contributors
+Contributors
 --
 * Carlos Garcia Saura
+* Roberto Barrilero
 * *Add your name here if you contribute to the wiki*
 
 Disclaimer  
