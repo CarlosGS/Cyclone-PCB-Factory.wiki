@@ -4,6 +4,9 @@
 
 All the necessary files can be found in the [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) section of the GitHub repository.  
 
+
+Instructions
+--
 1. [**Assembly of the X axis**](Assembly-of-the-X-axis)  
 1. [**Assembly of the Y axis**](Assembly-of-the-Y-axis)  
 1. [**Assembly of the Z axis**](Assembly-of-the-Z-axis)  
