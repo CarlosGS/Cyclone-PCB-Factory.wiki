@@ -18,3 +18,14 @@ Consumables
 | Misc. tools/materials | Othermachine Co. ([store link](https://othermachine.co/store/)) | United States | High quality endmill tools, PCB substrate, wax, HDPE, machinable foam, etc. |
 
 \* Important: Whenever purchasing PCB substrate, make sure it does *not* contain fiber glass (commonly FR-4 PCB). **FR-4 is toxic when milled and can cause respiratory problems**. Instead **look for FR-1, phenolic or paper-based PCB substrates**. These also produce less wear on the endmill tools.
+
+
+Please help other builders by fixing the wiki if you spot any mistake. Thanks! :-)
+--
+
+Credits
+--
+* Carlos Garcia Saura
+* *Add your name here if you contribute to the wiki*
+
+License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
