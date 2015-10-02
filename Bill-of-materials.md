@@ -78,5 +78,7 @@ Please help other builders by fixing the wiki if you spot any mistake. Thanks! :
 
 Credits
 --
-Bill of materials created by **Roberto Barrilero**  
+* Roberto Barrilero
+* Carlos Garcia Saura
+* *Add your name here if you contribute to the wiki*
 License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
