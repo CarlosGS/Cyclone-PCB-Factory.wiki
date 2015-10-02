@@ -80,6 +80,6 @@ Créditos
 --
 * Roberto Barrilero
 * Carlos Garcia Saura
-* *Añade tu nombre si editas ésta wiki*
+* *Añade tu nombre si editas esta wiki*
 
 Licencia: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
