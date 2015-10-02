@@ -13,6 +13,8 @@ Then follow the instruction manual in this order:
 1. [**Assembly of the Z axis**](Assembly-of-the-Z-axis)  
 1. [**Connection of the electronics**](Connection-of-the-electronics)  
 
+**[List of material suppliers](List-of-suppliers)**
+
 Instrucciones en Español / Instructions in Spanish
 --
 Recopila los materiales de la [**lista de la compra**](ES.-Lista-de-la-compra) e **imprímete todas las piezas** (puedes encontrarlas en la carpeta [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) del repositorio GitHub).  
@@ -22,6 +24,8 @@ Cuando tengas todo listo, sigue las instrucciones de montaje paso a paso:
 1. [**Montaje del eje X**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_2_Montaje_del_Eje_X.pdf) (PDF)
 1. [**Montaje del eje Z**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_3_Montaje_del_Eje_Z.pdf) (PDF)
 1. [**Conexión de la electrónica**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_4_Montaje_de_la_Electronica.pdf) (PDF)
+
+**[Lista de tiendas donde comprar los materiales](List-of-suppliers)**
 
 Need support? Join the Mail list / Forum
 --
