@@ -1,9 +1,9 @@
-# Assembly instructions for Cyclone PCB Factory
+# Documentation for Cyclone PCB Factory
 
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/Media/CycloneV2.jpg)  
 
 
-Instructions
+Assembly instructions
 --
 Check out the [**bill of materials**](Bill-of-materials) and **3D print all the necessary parts** ( get them from the [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) section of the GitHub repository).  
 Then follow the instruction manual in this order:  
@@ -15,10 +15,18 @@ Then follow the instruction manual in this order:
 
 **[List of material suppliers](List-of-suppliers)**
 
-Usage instructions:
+
+
+
+Usage instructions
+--
 * [Hello world! Milling a bowl with bCNC](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
 
-Instrucciones en Español / Instructions in Spanish
+
+
+
+
+(Spanish) Instrucciones de montaje
 --
 Recopila los materiales de la [**lista de la compra**](ES.-Lista-de-la-compra) e **imprímete todas las piezas** (puedes encontrarlas en la carpeta [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) del repositorio GitHub).  
 Cuando tengas todo listo, sigue las instrucciones de montaje paso a paso:  
@@ -30,14 +38,23 @@ Cuando tengas todo listo, sigue las instrucciones de montaje paso a paso:
 
 (Inglés) **[Lista de tiendas donde comprar los materiales](List-of-suppliers)**
 
-Instrucciones de uso:
+
+
+(Spanish) Instrucciones de uso
+--
 * (Inglés) [Hola mundo! Fresa un cuenco con bCNC](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
+
+
+
+
 
 Need support? Join the Mail list / Forum
 --
 If you are interested in this project, please consider joining our mail list:  
 **English: <https://groups.google.com/forum/#!forum/cyclone-pcb-factory>**  
 **Spanish/Español: <https://groups.google.com/forum/#!forum/cyclone-pcb-factory-es>**  
+
+
 
 Credits
 --
@@ -49,7 +66,7 @@ Contributors
 --
 * Carlos Garcia Saura
 * Roberto Barrilero
-* *Add your name here if you contribute to the wiki*
+* *Add your name here if you contribute to the wiki* / *Añade tu nombre si editas ésta wiki*
 
 Disclaimer  
 --
