@@ -1,3 +1,5 @@
+**[Lista de tiendas donde comprar los materiales](List-of-suppliers)**
+
 Tornillos
 --
 | Descripción | Cantidad |
