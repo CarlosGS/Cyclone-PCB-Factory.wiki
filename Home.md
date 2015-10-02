@@ -20,7 +20,7 @@ Then follow the instruction manual in this order:
 
 Usage instructions
 --
-* [Hello world! Milling a bowl with bCNC](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
+* [**Hello world! Milling a bowl with bCNC**](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
 
 
 
@@ -42,7 +42,7 @@ Cuando tengas todo listo, sigue las instrucciones de montaje paso a paso:
 
 (Spanish) Instrucciones de uso
 --
-* (Inglés) [Hola mundo! Fresa un cuenco con bCNC](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
+* (Inglés) [**Hola mundo! Fresa un cuenco con bCNC**](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
 
 
 
