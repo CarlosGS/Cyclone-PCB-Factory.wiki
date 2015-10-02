@@ -5,6 +5,8 @@ Cyclone kits
 | bq ([product link](http://store.bq.com/es/cyclone)) | European Union  | Full kit ([unboxing video by Factoría Maker](https://www.youtube.com/watch?v=IcFuRt7Uhy4)) |
 | MixSHOP ([product link](http://mixshop.com/index.php?main_page=product_info&products_id=266)) | USA, Canada | Does not include Spindle, drill set, milling materials |
 
+*The maintainer of Cyclone PCB Factory acknowledges he has no economic relation with any of these sellers*
+
 Consumables
 --
 | Item | Seller | Country | Description |
