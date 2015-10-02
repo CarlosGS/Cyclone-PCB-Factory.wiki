@@ -78,5 +78,8 @@ Por favor, ayuda a otros constructores modificando la wiki si encuentras algún 
 
 Créditos
 --
-Lista creada por **Roberto Barrilero**  
+* Roberto Barrilero
+* Carlos Garcia Saura
+* *Añade tu nombre si editas ésta wiki*
+
 Licencia: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
