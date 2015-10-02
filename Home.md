@@ -58,7 +58,7 @@ If you are interested in this project, please consider joining our mail list:
 
 Credits
 --
-[Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**. These were in PDF and have been ported into a wiki by the Cyclone community.  
+[Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**. These were in PDF and have been ported into the wiki by the Cyclone community.  
 ![CC-BY-SA](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/bq-logo-cc-sa-small-150px.png)  
 License: **Attribution - Share Alike - Creative Commons (<http://creativecommons.org/licenses/by-sa/4.0/>)**  
 
