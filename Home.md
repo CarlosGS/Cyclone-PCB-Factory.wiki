@@ -15,6 +15,9 @@ Then follow the instruction manual in this order:
 
 **[List of material suppliers](List-of-suppliers)**
 
+Usage instructions:
+* [Hello world! Milling a bowl with bCNC](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
+
 Instrucciones en Español / Instructions in Spanish
 --
 Recopila los materiales de la [**lista de la compra**](ES.-Lista-de-la-compra) e **imprímete todas las piezas** (puedes encontrarlas en la carpeta [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) del repositorio GitHub).  
@@ -25,7 +28,10 @@ Cuando tengas todo listo, sigue las instrucciones de montaje paso a paso:
 1. [**Montaje del eje Z**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_3_Montaje_del_Eje_Z.pdf) (PDF)
 1. [**Conexión de la electrónica**](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/AssemblyInstructions/Cyclone_QSG_4_Montaje_de_la_Electronica.pdf) (PDF)
 
-**[Lista de tiendas donde comprar los materiales](List-of-suppliers)**
+(Inglés) **[Lista de tiendas donde comprar los materiales](List-of-suppliers)**
+
+Instrucciones de uso:
+* (Inglés) [Hola mundo! Fresa un cuenco con bCNC](https://github.com/carlosgs/grblForCyclone/wiki/2%29-Hello-World!-Mill-a-bowl-with-bCNC)
 
 Need support? Join the Mail list / Forum
 --
