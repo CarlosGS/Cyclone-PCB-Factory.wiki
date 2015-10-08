@@ -70,6 +70,10 @@ This is the second part of the assembly process. You need to have built [the Y a
 
 Excellent! Now you can proceed to the [assembly of the Z axis](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki/Assembly-of-the-Z-axis)  
 
+
+Please help other builders by fixing the wiki if you spot any mistake. Thanks! :-)
+--
+
 Credits
 --
 [Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**. ([list of translation contributors](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki#translation-contributors))  
