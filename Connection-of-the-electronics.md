@@ -40,6 +40,10 @@ You are done! Congratulations!! :-)
 --
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/Media/CycloneV2.jpg)  
 
+
+Please help other builders by fixing the wiki if you spot any mistake. Thanks! :-)
+--
+
 Credits
 --
 [Original instructions](http://diwo.bq.com/como-montar-cyclone-paso-a-paso/) by **bq**. ([list of translation contributors](https://github.com/carlosgs/Cyclone-PCB-Factory/wiki#translation-contributors))  
