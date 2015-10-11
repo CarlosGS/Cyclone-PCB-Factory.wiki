@@ -48,6 +48,11 @@ Cuando tengas todo listo, sigue las instrucciones de montaje paso a paso:
 
 
 
+(French) Instructions de montage et Manuel d'utilisation
+--
+Read: <https://www.gitbook.com/book/couby/cyclone-pcb-factory/details>  
+
+
 Need support? Join the Mail list / Forum
 --
 If you are interested in this project, please consider joining our mail list:  
@@ -66,6 +71,7 @@ Contributors
 --
 * Carlos Garcia Saura
 * Roberto Barrilero
+* Frédéric Coubard
 * *Add your name here if you contribute to the wiki* / *Añade tu nombre si editas ésta wiki*
 
 Disclaimer  
