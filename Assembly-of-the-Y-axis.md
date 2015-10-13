@@ -90,7 +90,8 @@ This is the first part of the assembly process.
 --
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/15a.jpg)  
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/15b.jpg)  
-
+**Assembly tip:** Use pieces of a straw to keep the nuts in place (by [Pablo2048](http://www.xpablo.cz/?p=700))  
+![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/15b.jpg)  
 
 16) Mount the workbed and adjust the anti-backlash mechanism
 --
