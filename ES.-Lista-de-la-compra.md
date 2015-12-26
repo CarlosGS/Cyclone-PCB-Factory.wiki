@@ -57,8 +57,8 @@ Misceláneo
 | Electrónica Mega3D | 1 |
 | Fuente de alimentación 12V (min. 2 Amp) | 1 |
 | Muelle \* | 4 |
-| Base principal (madera o metacrilato). 280x250mm | 1 |
-| Base de trabajo  (madera o metacrilato). 215x120mm | 1 |
+| Base principal (madera o metacrilato). 280x250mm [Plantilla para taladrar](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_base_template_A4.pdf) | 1 |
+| Base de trabajo  (madera o metacrilato). 215x120mm [Plantilla para taladrar](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_workbed_template_A4.pdf) | 1 |
 | Tubo de silicona. 12x16x50mm | 1 metro |
 | Motor NEMA 17 | 3 |
 | Tubo recogecables | 1 metro |
