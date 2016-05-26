@@ -15,6 +15,7 @@ Then follow the instruction manual in this order:
 
 **[List of material suppliers](List-of-suppliers)**
 
+**NOTE:** An alternative set of instructions made by user Tatubias is available [in the wiki page](http://reprap.org/wiki/Cyclone_PCB_Factory_Build_Manual)
 
 
 
