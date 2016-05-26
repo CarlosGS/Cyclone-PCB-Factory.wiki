@@ -103,7 +103,7 @@ This is the first part of the assembly process.
 --
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/17a.jpg)  
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/AssemblyInstructions/1_Y_axis/17b.jpg)  
-
+**NOTE:** The purpose of part A is simply to "hide" the head of the two screws that are in the middle of the base. It is done this way in order to simplify manufacture of the base parts with a laser cutter. You don't need to build the base this way unless you are using laser cut parts.
 
 18) Prepare the motor for the Y axis
 --
