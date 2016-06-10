@@ -60,7 +60,7 @@ Miscellaneous
 | Main base (wood or plexiglass). 280x250mm [Drilling template](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_base_template_A4.pdf) | 1 |
 | Work base (wood or plexiglass). 215x120mm [Drilling template](https://github.com/carlosgs/Cyclone-PCB-Factory/raw/master/Output_files/templates/Cyclone_workbed_template_A4.pdf) | 1 |
 | Silicone tube 12x16x50mm | 1 meter |
-| NEMA 17 motor | 3 |
+| NEMA 17 motor. 1.8 deg, 4.8 kg/cm (or similar) | 3 |
 | Cable guide tube | 1 meter |
 | Probe cable (w/ crocodile clips) | 1 |
 
