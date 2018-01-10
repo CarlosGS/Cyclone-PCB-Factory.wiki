@@ -5,7 +5,7 @@
 
 Assembly instructions
 --
-Check out the [**bill of materials**](Bill-of-materials) and **3D print all the necessary parts** ( get them from the [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) section of the GitHub repository).  
+Check out the [**bill of materials**](Shopping-list) and **3D print all the necessary parts** ( get them from the [Releases](https://github.com/carlosgs/Cyclone-PCB-Factory/releases) section of the GitHub repository).  
 Then follow the instruction manual in this order:  
 
 1. [**Assembly of the Y axis**](Assembly-of-the-Y-axis)  
