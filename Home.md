@@ -2,6 +2,8 @@
 
 ![Photo](https://github.com/carlosgs/Cyclone-PCB-Factory/blob/master/Media/CycloneV2.jpg)  
 
+Please note that this project is no longer active and is of historical interest only.
+==
 
 Assembly instructions
 --
