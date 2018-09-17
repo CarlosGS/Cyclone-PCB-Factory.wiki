@@ -15,6 +15,7 @@ Consumables
 | Item | Seller | Country | Description |
 |---|---|---|---|
 | FR-1 PCB substrate | Conrad ([product link](http://www.conrad.com/ce/en/product/528382/)) | Worldwide | Safe paper-based substrate \* |
+| FR-2 PCB substrate | Pinzhi Amazon ([product link](https://www.amazon.es/gp/product/B00YWL4D0Q)) | Worldwide | Safe paper-based substrate \* |
 | 1/8" V endmill bit | eBay: supermario-au ([product link](http://www.ebay.com/itm/140790334068)) | Worldwide | Purpose: PCB/plexiglass/wood/wax engraving |
 | 1/8" 0.8mm Drill bit | eBay: supermario-au ([product link](http://www.ebay.com/itm/140982012540)) | Worldwide | Purpose: PCB/plexiglas/wood/wax drilling |
 | 1/8" 1.2mm Drill bit | eBay: supermario-au ([product link](http://www.ebay.com/itm/130676424274)) | Worldwide | Purpose: PCB/plexiglas/wood/wax drilling |
